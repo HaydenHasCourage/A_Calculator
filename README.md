@@ -1,6 +1,7 @@
 # A_Calculator
 
 this is a calculator I built by my self using my own logical thinking. 
+<img width="1192" height="494" alt="image" src="https://github.com/user-attachments/assets/f11a1244-f108-40eb-95b4-c0617fb1118b" />
 
 
 # HOW TO USE:
