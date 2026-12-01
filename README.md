@@ -1,7 +1,7 @@
 # A_Calculator
 
 this is a calculator I built by my self using my own logical thinking. 
-<img width="1192" height="494" alt="image" src="https://github.com/user-attachments/assets/6f5c931b-51da-4807-9d3b-f1d5c883807b" />
+
 
 # HOW TO USE:
 1. Download the Calculator.exe
