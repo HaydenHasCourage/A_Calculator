@@ -2,66 +2,91 @@
 #include <iostream>
 using namespace std;
 
-string lastOperation;
 string operations = "+";
-double Inputs;
+double InputedNumber;
+string Input;
 double calculatedValue = 0;
 
 
 int main(){
     cout << "Welcome to the calculator";
-    for(int i = 0; i< 20; i++){
-        cin >> Inputs;
-        cin >> operations;
-        if (operations == "+"){
-            calculatedValue += Inputs;
-            lastOperation = "+";
-        }
-        else if(operations == "-"){
+    cout << "\n" << "Type in exit to exit the calculator program";
+    cout << "\n" << "Press enter after each line";
+    cout << "\n";
+    while(true){
+        for(int i = 0; i< 20; i++){
+            cin >> Input;
+            if(Input == "exit" || operations =="exit"){
+                break;
+            }
 
-            calculatedValue -= Inputs;
+
+            
+            InputedNumber = stod(Input);
+
             if (i == 0){
-                calculatedValue += Inputs *2;
-            }
-            lastOperation = "-";
-        }
-        else if(operations == "*" && i == 0){
+                if (operations == "+"){
+                    calculatedValue += InputedNumber;
+                    
+                }
+                if(operations == "-"){
 
-            calculatedValue += Inputs;
-            lastOperation = "*";
-        }
-        else if(operations == "*" && i != 0){
-            calculatedValue *= Inputs;
-            lastOperation = "*";
-        }
-        else if(operations == "/" && i == 0){
-            calculatedValue += Inputs;
-            lastOperation = "/";
-        }
-        else if(operations == "/" && i != 0){
-            calculatedValue /= Inputs;
-            lastOperation = "/";
-        }
-        else if(operations == "="){
-            if (lastOperation == "+"){
-                calculatedValue += Inputs;
+                    calculatedValue -= InputedNumber;
+                    
+                }
+                if(operations == "*"){
+                    calculatedValue += InputedNumber;
+                    
+                }
+                if (operations == "/")
+                {
+                    calculatedValue += InputedNumber;
+                }
+                
             }
-            else if (lastOperation == "-"){
-                calculatedValue -= Inputs;
+            else{
+                if (operations == "+"){
+                    calculatedValue += InputedNumber;
+                    
+                }
+                else if(operations == "-"){
+
+                    calculatedValue -= InputedNumber;
+                    
+                }
+                else if(operations == "*"){
+                    calculatedValue *= InputedNumber;
+                }
+                else if (operations == "/"){
+                    calculatedValue /= InputedNumber;
+                }
             }
-            else if(lastOperation == "*"){
-                calculatedValue *= Inputs;
+            cin >> operations;
+            if(Input == "exit" || operations =="exit"){
+                break;
             }
-            else if (lastOperation == "/"){
-                calculatedValue /= Inputs;
+            if(operations == "="){
+                cout << calculatedValue;
+                cout << "\n" << "Please enter your next equation: ";
+                operations = "+";
+                calculatedValue = 0;
+                break;
+            
             }
+
+            
+            
+            
+        }
+        if(Input == "exit" || operations =="exit"){
             break;
         }
+            
         
-        
-    }
-    cout << calculatedValue;
-
+    }  
 
 
 }
+
+
+
