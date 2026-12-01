@@ -1,0 +1,32 @@
+# A_Calculator
+
+this is a calculator I built by my self using my own logical thinking. 
+<img width="1192" height="494" alt="image" src="https://github.com/user-attachments/assets/6f5c931b-51da-4807-9d3b-f1d5c883807b" />
+
+# HOW TO USE:
+1. Download the Calculator.exe
+2. open the file
+3. and you are good to go!
+
+# Current Features:
+-able to do addition, subtraction, multiplication, division
+
+
+
+
+# Work in progress: 
+
+-The code reads from left to right, so it doesn't follow the PEMDAS sequence (still working on that)
+-Doesn't look very clean yet, trying to make it more user-friendly
+-there is some bugs that causes the calculator to print out the wrong value when doing more complicated equations
+
+
+
+
+
+
+
+
+# Notes:
+I am still learning C++ so this might project might have a lot of bugs, but I working hard to fix all the bugs and provide a better calculating experience. 
+Any advices are welcome!
