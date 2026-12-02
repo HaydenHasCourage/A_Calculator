@@ -7,7 +7,16 @@ this is a calculator I built by my self using my own logical thinking.
 # HOW TO USE:
 1. Download the Calculator.exe
 2. open the file
-3. and you are good to go!
+3. enter your input line by line
+4. if you want to end this equation input =
+5. if you want to exit the window key in **exit**
+
+## Example:
+
+
+
+*the user must enter according to this format*
+
 
 # Current Features:
 -able to do addition, subtraction, multiplication, division
