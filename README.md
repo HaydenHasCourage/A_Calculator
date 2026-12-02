@@ -13,6 +13,7 @@ this is a calculator I built by my self using my own logical thinking.
 
 ## Example:
 
+<img width="972" height="397" alt="image" src="https://github.com/user-attachments/assets/c6e0b0ea-e626-4c95-aa00-13f4180ae7ec" />
 
 
 *the user must enter according to this format*
@@ -27,7 +28,9 @@ this is a calculator I built by my self using my own logical thinking.
 # Work in progress: 
 
 -The code reads from left to right, so it doesn't follow the PEMDAS sequence (still working on that)
+
 -Doesn't look very clean yet, trying to make it more user-friendly
+
 -there is some bugs that causes the calculator to print out the wrong value when doing more complicated equations
 
 
